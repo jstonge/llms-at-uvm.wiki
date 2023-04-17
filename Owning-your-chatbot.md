@@ -8,4 +8,5 @@
 * [OpenAssistant](https://huggingface.co/OpenAssistant/oasst-sft-1-pythia-12b)
 
 ### LLMs from scratch
-* [nanoGPT](https://github.com/karpathy/nanoGPT)
+* [minGPT](https://github.com/karpathy/minGPT)
+* [nanoGPT](https://github.com/karpathy/nanoGPT): rewrite of `minGPT` that prioritizes teeth over education.
