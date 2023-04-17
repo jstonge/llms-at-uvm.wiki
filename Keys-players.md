@@ -1,18 +1,16 @@
-## Key organizations driving the growth of LLMs
-
-#### Startups
+### Startups
 
 * [eleuther.ai](https://www.eleuther.ai/)
 * [openAI](https://openai.com/)
 * [nomic.ai](https://home.nomic.ai/)
 * [huggingface](https://huggingface.co/)
 
-#### Academia
+### Academia
 
 * [Stanford's Center for Research on Foundation Models](https://crfm.stanford.edu/)
 * [Chris Ré's lab (Stanford)](https://hazyresearch.stanford.edu/)
 
-#### GAFA
+### GAFA
 
 * [Microsoft's new Bing search Engine](https://www.microsoft.com/en-us/bing?form=MW00X7&ef_id=_k_CjwKCAjw3POhBhBQEiwAqTCuBpK7M2Fg1TpCzGdzykblgtVk4cmOoa6_PT4IahrhOqlOsHffb5e_ABoCI24QAvD_BwE_k_&OCID=AIDcmmf8m4fdss_SEM__k_CjwKCAjw3POhBhBQEiwAqTCuBpK7M2Fg1TpCzGdzykblgtVk4cmOoa6_PT4IahrhOqlOsHffb5e_ABoCI24QAvD_BwE_k_&gclid=CjwKCAjw3POhBhBQEiwAqTCuBpK7M2Fg1TpCzGdzykblgtVk4cmOoa6_PT4IahrhOqlOsHffb5e_ABoCI24QAvD_BwE)
 * [Google's BARD](https://bard.google.com/?hl=en)
