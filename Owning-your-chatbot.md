@@ -2,6 +2,7 @@
 * [2023-04-12 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
   * [:hugs: togethercomputer/RedPajama-Data-1T](https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T)
   * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
+  * [Hacker news](https://news.ycombinator.com/item?id=35600860)
 
 ### Open source LLMs
 
