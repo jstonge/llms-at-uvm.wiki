@@ -17,6 +17,8 @@
 * [2023-04-12 - Dolly 2.0](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm)
   * [:hugs: databricks/dolly-v2-12b](https://huggingface.co/databricks/dolly-v2-12b)
 * [2023-03-24 - Dolly](https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html)
+* [:octocat: 2023-03-14 THUDM/ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B/blob/main/README_en.md)
+  * [:bird: Thread](https://twitter.com/thukeg/status/1635669602020601859) 
 * [2023-03-13 - Alpaca 7B](https://crfm.stanford.edu/2023/03/13/alpaca.html)
   * [:octocat: tatsu-lab/stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
 * [2023-02-24 - LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/)
