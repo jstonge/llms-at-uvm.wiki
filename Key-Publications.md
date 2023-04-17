@@ -1,0 +1,17 @@
+## Key papers and other publications (from newer to older)
+
+### Opinionated must-read blog posts
+
+* [2023-03-15 - First-Mile vs. Last-Mile AI Systems in the Era of Foundation Models](https://hazyresearch.stanford.edu/blog/2023-03-15-firstmile-lastmile-fm)
+* [2023-03-14 - openAI's GPT-4 announcement](https://openai.com/research/gpt-4)
+* [2022-11-17 - Language Models are Changing AI: The Need for Holistic Evaluation](https://crfm.stanford.edu/2022/11/17/helm.html)
+* [:mortar_board: 2018-06-27  - illustrated-transformer](https://jalammar.github.io/illustrated-transformer/)
+
+### List of lists and lit review
+
+* [All the transformers](https://github.com/huggingface/transformers#model-architectures)
+
+### Relevant threads
+* [:bird: 2023-04-17 - Three most notable model releases during following the release of LLaMA,](https://twitter.com/cwolferesearch/status/1647990311547797504)
+
+### Papers
