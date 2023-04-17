@@ -2,3 +2,4 @@
 
 * [Owning-your-chatbot](https://github.com/jstonge/llms-at-uvm/wiki/Owning-your-chatbot): What would it take to have our own ChatGPT?
 * [LLMs-are-bad](https://github.com/jstonge/llms-at-uvm/wiki/LLMs-are-bad): The many ways LLMs suck.
+* [Key-Players](https://github.com/jstonge/llms-at-uvm/wiki/Keys-players): All aboard the LLMs' bandwagon.
