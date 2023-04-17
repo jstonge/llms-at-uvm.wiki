@@ -1,5 +1,3 @@
-## Key papers and other publications (from newer to older)
-
 ### Opinionated must-read blog posts
 
 * [2023-03-15 - First-Mile vs. Last-Mile AI Systems in the Era of Foundation Models](https://hazyresearch.stanford.edu/blog/2023-03-15-firstmile-lastmile-fm)
