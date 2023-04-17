@@ -1,3 +1,4 @@
 # List of resources to have our own foundational model at UVM
 
-* [Owning-your-chatbot](https://github.com/jstonge/llms-at-uvm/wiki/Owning-your-chatbot)
+* [Owning-your-chatbot](https://github.com/jstonge/llms-at-uvm/wiki/Owning-your-chatbot): What would it take to have our own ChatGPT?
+* [LLMs-are-bad](https://github.com/jstonge/llms-at-uvm/wiki/LLMs-are-bad): The many ways LLMs suck.
