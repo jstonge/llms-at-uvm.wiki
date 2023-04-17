@@ -4,7 +4,7 @@
   * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
   * [Hacker news](https://news.ycombinator.com/item?id=35600860)
 
-### Open source LLMs
+### "Open source" LLMs
 
 * [:hugs: 2023-04-15 - OpenAssistant/oasst-sft-1-pythia-12b](https://huggingface.co/OpenAssistant/oasst-sft-1-pythia-12b)
   * [:bird: Thread](https://twitter.com/omarsar0/status/1647339407173664772)
@@ -16,6 +16,9 @@
   * [:octocat: Significant-Gravitas/Auto-GPT](https://github.com/Significant-Gravitas/Auto-GPT)
 * [2023-04-12 - Dolly 2.0](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm)
   * [:hugs: databricks/dolly-v2-12b](https://huggingface.co/databricks/dolly-v2-12b)
+* [:octocat: 2023-04-03 - EleutherAI/pythia](https://github.com/EleutherAI/pythia)
+  * [:hugs: EleutherAI/pythia-70m-deduped](https://huggingface.co/EleutherAI/pythia-70m-deduped)
+  * [:skull_and_crossbones: paper](https://arxiv.org/pdf/2304.01373.pdf)
 * [2023-03-24 - Dolly](https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html)
 * [:octocat: 2023-03-14 THUDM/ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B/blob/main/README_en.md)
   * [:bird: Thread](https://twitter.com/thukeg/status/1635669602020601859) 
