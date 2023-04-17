@@ -1,7 +1,10 @@
 ### Startups
 
 * [eleuther.ai](https://www.eleuther.ai/)
+* [anthropic](https://www.anthropic.com/)
 * [openAI](https://openai.com/)
+* [ai21](https://www.ai21.com/)
+* [cohere.aihttps://cohere.ai/)
 * [nomic.ai](https://home.nomic.ai/)
 * [huggingface](https://huggingface.co/)
 
