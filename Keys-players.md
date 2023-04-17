@@ -10,6 +10,7 @@
 #### Academia
 
 * [Stanford's Center for Research on Foundation Models](https://crfm.stanford.edu/)
+* [Chris Ré's lab (Stanford)](https://hazyresearch.stanford.edu/)
 
 #### GAFA
 
