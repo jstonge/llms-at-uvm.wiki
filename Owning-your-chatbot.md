@@ -1,30 +1,33 @@
 ### Relevant resources to deploy our own large lingual models at UVM:
-* [2023-04-12 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
+* [:globe_with_meridians: 2023-04-12 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
   * [:hugs: togethercomputer/RedPajama-Data-1T](https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T)
   * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
   * [Hacker news](https://news.ycombinator.com/item?id=35600860)
 
 ### "Open source" LLMs
 
+* [:globe_with_meridians: 2023-04-19 Stability AI Launches the First of its StableLM Suite of Language Models](https://stability.ai/blog/stability-ai-launches-the-first-of-its-stablelm-suite-of-language-models)
+  * [:octocat: stability-AI/stableLM/](https://github.com/stability-AI/stableLM/)
+  * [:hugs: stabilityai/stablelm-tuned-alpha-7b](https://huggingface.co/spaces/stabilityai/stablelm-tuned-alpha-chat) 
 * [:hugs: 2023-04-15 - OpenAssistant/oasst-sft-1-pythia-12b](https://huggingface.co/OpenAssistant/oasst-sft-1-pythia-12b)
   * [:bird: Thread](https://twitter.com/omarsar0/status/1647339407173664772)
   * [:skull_and_crossbones: paper](https://t.co/t3y2Y2Z5hw)
 * [:octocat: 2023-04-12 - nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)
   * [:hugs: nomic-ai/gpt4all-j-prompt-generations](https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations)
   * [:bird: Thread](https://twitter.com/andriy_mulyar/status/1646622168350875655?t=-j7jJqS8LRUTw3VPY3pR5Q&s=19)
-* [2023-04-12 - what-is-auto-gpt-and-why-do-we-care/](https://autogpt.net/what-is-auto-gpt-and-why-do-we-care/)
+* [:globe_with_meridians: 2023-04-12 - what-is-auto-gpt-and-why-do-we-care/](https://autogpt.net/what-is-auto-gpt-and-why-do-we-care/)
   * [:octocat: Significant-Gravitas/Auto-GPT](https://github.com/Significant-Gravitas/Auto-GPT)
 * [2023-04-12 - Dolly 2.0](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm)
   * [:hugs: databricks/dolly-v2-12b](https://huggingface.co/databricks/dolly-v2-12b)
 * [:octocat: 2023-04-03 - EleutherAI/pythia](https://github.com/EleutherAI/pythia)
   * [:hugs: EleutherAI/pythia-70m-deduped](https://huggingface.co/EleutherAI/pythia-70m-deduped)
   * [:skull_and_crossbones: paper](https://arxiv.org/pdf/2304.01373.pdf)
-* [2023-03-24 - Dolly](https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html)
+* [:globe_with_meridians: 2023-03-24 - Dolly](https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html)
 * [:octocat: 2023-03-14 THUDM/ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B/blob/main/README_en.md)
   * [:bird: Thread](https://twitter.com/thukeg/status/1635669602020601859) 
-* [2023-03-13 - Alpaca 7B](https://crfm.stanford.edu/2023/03/13/alpaca.html)
+* [:globe_with_meridians: 2023-03-13 - Alpaca 7B](https://crfm.stanford.edu/2023/03/13/alpaca.html)
   * [:octocat: tatsu-lab/stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
-* [2023-02-24 - LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/)
+* [:globe_with_meridians: 2023-02-24 - LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/)
 
 
 ### LLMs from scratch
