@@ -1,3 +1,4 @@
 ### Large language models are no silver bullet
-* [2023-04-06 - chatgpt-isnt-hallucinating-its-bullshitting](https://undark.org/2023/04/06/chatgpt-isnt-hallucinating-its-bullshitting/)
-* [2023-04-13 - microsoft-bing-ai-chatbot-error](https://www.washingtonpost.com/technology/2023/04/13/microsoft-bing-ai-chatbot-error/)
+* [:globe_with_meridians: 2023-04-13 - Auto-GPT Unmasked: The Hype and Hard Truths of Its Production Pitfalls](https://jina.ai/news/auto-gpt-unmasked-hype-hard-truths-production-pitfalls/); autogpt is costly, it gets stuck, the Vector DB is an overkill Solution. Asynchronous programming and fostering inter-agent communication with generative agents is the future (see [this paper](https://github.com/jstonge/llms-at-uvm/wiki/Key-Publications#papers)).
+* [:globe_with_meridians: 2023-04-13 - microsoft-bing-ai-chatbot-error](https://www.washingtonpost.com/technology/2023/04/13/microsoft-bing-ai-chatbot-error/)
+* [:globe_with_meridians: 2023-04-06 - chatgpt-isnt-hallucinating-its-bullshitting](https://undark.org/2023/04/06/chatgpt-isnt-hallucinating-its-bullshitting/)
