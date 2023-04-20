@@ -13,3 +13,4 @@
 * [:bird: 2023-04-17 - Three most notable model releases during following the release of LLaMA,](https://twitter.com/cwolferesearch/status/1647990311547797504)
 
 ### Papers
+* [ 2023-04-07 - Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442?ref=jina-ai-gmbh.ghost.io)
