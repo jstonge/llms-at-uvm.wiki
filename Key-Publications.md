@@ -1,6 +1,8 @@
 ### Opinionated must-read blog posts
 
-* [Best practices for prompt engineering with OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api); The advices of OpenAi's people for prompt engineering. Must read.
+* [Api Reference](https://platform.openai.com/docs/api-reference/completions/create); Good place to familiarize yourself with the data structure that GPTs expect, as well as the various parameters.
+* [Best practices for prompt engineering with OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api); The advices of OpenAi's people for prompt engineering. 
+* [Best practices for fine-tuning GPT-3 to classify text](https://docs.google.com/document/d/1rqj7dkuvl7Byd5KQPUJRxc19BJt8wo0yHNwK84KfU3Q/edit); Official guide to fine-tune GPTs when you don't get what you want. Contains references to other resources. 
 * [2023-03-15 - First-Mile vs. Last-Mile AI Systems in the Era of Foundation Models](https://hazyresearch.stanford.edu/blog/2023-03-15-firstmile-lastmile-fm)
 * [2023-03-14 - openAI's GPT-4 announcement](https://openai.com/research/gpt-4)
 * [2022-11-17 - Language Models are Changing AI: The Need for Holistic Evaluation](https://crfm.stanford.edu/2022/11/17/helm.html)
