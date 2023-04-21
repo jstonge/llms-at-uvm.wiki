@@ -6,7 +6,11 @@
 * [2023-03-15 - First-Mile vs. Last-Mile AI Systems in the Era of Foundation Models](https://hazyresearch.stanford.edu/blog/2023-03-15-firstmile-lastmile-fm)
 * [2023-03-14 - openAI's GPT-4 announcement](https://openai.com/research/gpt-4)
 * [2022-11-17 - Language Models are Changing AI: The Need for Holistic Evaluation](https://crfm.stanford.edu/2022/11/17/helm.html)
-* [:mortar_board: 2018-06-27  - illustrated-transformer](https://jalammar.github.io/illustrated-transformer/)
+
+### Pedagogical materials
+
+* [:book: 2023-06-30 Attention Mechanisms and Transformers](https://www.d2l.ai/chapter_attention-mechanisms-and-transformers/index.html)
+* [:globe_with_meridians:  2018-06-27  - illustrated-transformer](https://jalammar.github.io/illustrated-transformer/)
 
 ### List of lists and lit review
 
