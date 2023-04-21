@@ -7,3 +7,8 @@
 * [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts#prompts); Interesting book to get started and find more thorough references. They go through the different types of prompting techniques, and how to combine them.
 * [Best practices for prompt engineering with OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api); The advices of OpenAi's people for prompt engineering.
 * [Best practices for fine-tuning GPT-3 to classify text](https://docs.google.com/document/d/1rqj7dkuvl7Byd5KQPUJRxc19BJt8wo0yHNwK84KfU3Q/edit)
+
+### Tooling
+
+* [Text Prompt IDEs](https://learnprompting.org/docs/tooling/IDEs/intro)
+* [PromptSource is a toolkit for creating, sharing and using natural language prompts.](https://github.com/bigscience-workshop/promptsource)
