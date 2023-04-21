@@ -1,3 +1,8 @@
 ### Strategies to get what you want from LLMs
 
 * [2023-04-13 - An example of LLM prompting for programming (Martin Fowler)](https://martinfowler.com/articles/2023-chatgpt-xu-hao.html); The article shows how one can combine `instructions` and `chain of though` with `ChatGPT` to write code that is self-testing.
+
+### Relevant repo and articles
+
+* [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts#prompts); Interesting book to get started and find more thorough references. They go through the different types of prompting techniques, and how to combine them.
+* [Best practices for prompt engineering with OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api); The advices of OpenAi's people for prompt engineering.
