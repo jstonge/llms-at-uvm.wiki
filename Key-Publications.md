@@ -9,7 +9,8 @@
 
 * [All the transformers](https://github.com/huggingface/transformers#model-architectures)
 
-### Relevant threads
+### Relevant threads and articles
+* [:newspaper: 2023-04-19 - Auto-GPT, BabyAGI, and AgentGPT: How to use AI agents](https://mashable.com/article/autogpt-ai-agents-how-to-get-access)
 * [:bird: 2023-04-17 - Three most notable model releases during following the release of LLaMA,](https://twitter.com/cwolferesearch/status/1647990311547797504)
 
 ### Papers
