@@ -6,6 +6,7 @@
 #### Prompt engineering
 
 * [:globe_with_meridians: 2023-04-14 - Prompt Engineering vs. Blind Prompting](https://mitchellh.com/writing/prompt-engineering-vs-blind-prompting)
+* [:globe_with_meridians: 2023-03-15 Prompt Engineering(Lilian Weng)](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
 
 #### Fine-tuning
 
