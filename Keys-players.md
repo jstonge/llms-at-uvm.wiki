@@ -6,6 +6,7 @@
 * [ai21](https://www.ai21.com/)
 * [cohere.ai](https://cohere.ai/)
 * [nomic.ai](https://home.nomic.ai/)
+* [DAIR.ai](https://github.com/dair-ai)
 * [huggingface](https://huggingface.co/)
 
 ### Academia
