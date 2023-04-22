@@ -6,7 +6,6 @@
 * [ai21](https://www.ai21.com/)
 * [cohere.ai](https://cohere.ai/)
 * [nomic.ai](https://home.nomic.ai/)
-* [DAIR.ai](https://github.com/dair-ai)
 * [huggingface](https://huggingface.co/)
 
 ### Academia
@@ -19,3 +18,9 @@
 * [Microsoft's new Bing search Engine](https://www.microsoft.com/en-us/bing?form=MW00X7&ef_id=_k_CjwKCAjw3POhBhBQEiwAqTCuBpK7M2Fg1TpCzGdzykblgtVk4cmOoa6_PT4IahrhOqlOsHffb5e_ABoCI24QAvD_BwE_k_&OCID=AIDcmmf8m4fdss_SEM__k_CjwKCAjw3POhBhBQEiwAqTCuBpK7M2Fg1TpCzGdzykblgtVk4cmOoa6_PT4IahrhOqlOsHffb5e_ABoCI24QAvD_BwE_k_&gclid=CjwKCAjw3POhBhBQEiwAqTCuBpK7M2Fg1TpCzGdzykblgtVk4cmOoa6_PT4IahrhOqlOsHffb5e_ABoCI24QAvD_BwE)
 * [Google's BARD](https://bard.google.com/?hl=en)
 * [Meta's LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/)
+
+### People
+
+* [Elvis Saravia](https://dair.ai/)
+  - [:octocat:](https://github.com/omarsar)
+  - [:bird:](https://twitter.com/omarsar0)
