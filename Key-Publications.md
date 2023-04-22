@@ -9,12 +9,13 @@
 
 ### Pedagogical materials
 
+* [:book: :zero: DAIR's Prompt Engineering Guide](https://www.promptingguide.ai/)
 * [:book: 2023-06-30 Attention Mechanisms and Transformers](https://www.d2l.ai/chapter_attention-mechanisms-and-transformers/index.html)
 * [:globe_with_meridians:  2018-06-27  - illustrated-transformer](https://jalammar.github.io/illustrated-transformer/)
 
 ### List of lists and lit review
 
-* [All the transformers](https://github.com/huggingface/transformers#model-architectures)
+* [All the transformers](https://github.com/huggingface/transformers#model--architectures)
 
 ### Relevant threads and articles
 * [:newspaper: 2023-04-19 - Auto-GPT, BabyAGI, and AgentGPT: How to use AI agents](https://mashable.com/article/autogpt-ai-agents-how-to-get-access)
