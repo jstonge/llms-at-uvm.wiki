@@ -7,6 +7,10 @@
 
 * [:globe_with_meridians: 2023-04-14 - Prompt Engineering vs. Blind Prompting](https://mitchellh.com/writing/prompt-engineering-vs-blind-prompting)
 
+#### Fine-tuning
+
+* [:mortar_board: :hugs: Fine-tuning a masked language model](https://huggingface.co/learn/nlp-course/chapter7/3?fw=pt)
+
 ### Relevant repositories and articles
 
 * [:octocat: Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts#prompts); Interesting book to get started and find more thorough references. They go through the different types of prompting techniques, and how to combine them.
