@@ -9,6 +9,8 @@
 
 ### Pedagogical materials
 
+
+* [:book: :zero: Pretrain's Pretrain, Prompt, Predict](http://pretrain.nlpedia.ai/)
 * [:book: :zero: DAIR's Prompt Engineering Guide](https://www.promptingguide.ai/)
 * [:book: 2023-06-30 Attention Mechanisms and Transformers](https://www.d2l.ai/chapter_attention-mechanisms-and-transformers/index.html)
 * [:globe_with_meridians:  2018-06-27  - illustrated-transformer](https://jalammar.github.io/illustrated-transformer/)
