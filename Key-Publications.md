@@ -24,7 +24,12 @@
 * [:bird: 2023-04-17 - Three most notable model releases during following the release of LLaMA,](https://twitter.com/cwolferesearch/status/1647990311547797504)
 
 ### Papers
+
 * [2023-04-07 - Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)
 * [2022-03-15 - The Ghost in the Machine has an American accent: value conflict in GPT-3](https://arxiv.org/abs/2203.07785)
 * [2017-07-12 - Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741)
   * [:globe_with_meridians: Learning from human preferences](https://openai.com/research/learning-from-human-preferences)
+
+### talks and playlist
+
+* [:movie_camera: Stanford CS330: Deep Multi-Task and Meta Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rNjRoawgt72BBNwL2V7doGI)
