@@ -32,6 +32,7 @@
 
 ### LLMs from scratch
 
+* [:globe_with_meridians: Transformers from Scratch](https://e2eml.school/transformers.html)
 * [:octocat: minGPT](https://github.com/karpathy/minGPT)
 * [:octocat: nanoGPT](https://github.com/karpathy/nanoGPT): rewrite of `minGPT` that prioritizes teeth over education.
 
