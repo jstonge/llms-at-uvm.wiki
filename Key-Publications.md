@@ -37,4 +37,4 @@
 
 * [:movie_camera: Stanford CS330: Deep Multi-Task and Meta Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rNjRoawgt72BBNwL2V7doGI)
 * [:movie_camera: :mortar_board: ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/); short MOOC with Andrew NG and openAI's employee to teach how to do prompt engineering.
-  * [:notebook: deeplearningAI-l2-guidelines](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l2-guidelinesg.md)
+  * [:notebook: deeplearningAI-l2-guidelines](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l2-guidelines.md)
