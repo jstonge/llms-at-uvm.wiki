@@ -5,6 +5,7 @@
 
 #### Prompt engineering
 
+* [:globe_with_meridians: 2023-04-28 - You probably don't know how to do Prompt Engineering](https://gist.github.com/Hellisotherpeople/45c619ee22aac6865ca4bb328eb58faf)
 * [:globe_with_meridians: 2023-04-14 - Prompt Engineering vs. Blind Prompting](https://mitchellh.com/writing/prompt-engineering-vs-blind-prompting)
 * [:globe_with_meridians: 2023-03-15 Prompt Engineering(Lilian Weng)](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
 
