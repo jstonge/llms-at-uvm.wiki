@@ -38,3 +38,9 @@
 * [:movie_camera: Stanford CS330: Deep Multi-Task and Meta Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rNjRoawgt72BBNwL2V7doGI)
 * [:movie_camera: :mortar_board: ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/); short MOOC with Andrew NG and openAI's employee to teach how to do prompt engineering.
   * [:notebook: deeplearningAI-l2-guidelines](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l2-guidelines.md)
+  * [:notebook: deeplearningAI-l3-iterative-prompt-development](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l3-iterative-prompt-development.md)
+  * [:notebook: deeplearningAI-l4-summarizing](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l4-summarizing.md)
+  * [:notebook: deeplearningAI-l5-inferring](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l5-inferring.md)
+  * [:notebook: deeplearningAI-l6-transforming](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l6-transforming.md)
+  * [:notebook: deeplearningAI-l7-expanding](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l7-expanding.md)
+  * [:notebook: deeplearningAI-l8-chatbot](https://github.com/jstonge/llms-at-uvm/blob/main/deeplearningAI-l8-chatbot.md)
