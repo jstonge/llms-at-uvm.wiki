@@ -6,6 +6,7 @@
 
 ### "Open source" LLMs
 
+* [:globe_with_meridians: 2023-04-28 - Stability AI releases StableVicuna, the AI World’s First Open Source RLHF LLM Chatbot](https://stability.ai/blog/stablevicuna-open-source-rlhf-chatbot)
 * [:globe_with_meridians: 2023-04-19 Stability AI Launches the First of its StableLM Suite of Language Models](https://stability.ai/blog/stability-ai-launches-the-first-of-its-stablelm-suite-of-language-models)
   * [:octocat: stability-AI/stableLM/](https://github.com/stability-AI/stableLM/)
   * [:hugs: stabilityai/stablelm-tuned-alpha-7b](https://huggingface.co/spaces/stabilityai/stablelm-tuned-alpha-chat) 
