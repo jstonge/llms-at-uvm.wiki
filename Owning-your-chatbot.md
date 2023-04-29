@@ -40,3 +40,6 @@
 * [:octocat: minGPT](https://github.com/karpathy/minGPT)
 * [:octocat: nanoGPT](https://github.com/karpathy/nanoGPT): rewrite of `minGPT` that prioritizes teeth over education.
 
+### Subreddits
+
+* [r/LocalLLaMA/](https://www.reddit.com/r/LocalLLaMA/)
