@@ -28,10 +28,13 @@
 ### Papers
 
 * [2023-04-07 - Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)
+* [2022-03-22 - Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
+  * [:movie_camera: OpenAI InstructGPT: Training language models to follow instructions with human feedback ](https://www.youtube.com/watch?v=EWM9wT3z2kY)
 * [2022-03-15 - The Ghost in the Machine has an American accent: value conflict in GPT-3](https://arxiv.org/abs/2203.07785)
 * [2017-07-12 - Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741)
   * [:globe_with_meridians: Learning from human preferences](https://openai.com/research/learning-from-human-preferences)
 * [2021-02-19 - Calibrate Before Use: Improving Few-Shot Performance of Language Models(Zhao et. al)](https://arxiv.org/abs/2102.09690)
+* [2020-09-02 - Learning to summarize from human feedback](https://arxiv.org/abs/2009.01325)
 
 ### talks and playlist
 
