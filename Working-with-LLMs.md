@@ -13,6 +13,9 @@
 
 * [:mortar_board: :hugs: Fine-tuning a masked language model](https://huggingface.co/learn/nlp-course/chapter7/3?fw=pt)
 
+### RLHF
+* [:hugs: :globe_with_meridians:  Illustrating Reinforcement Learning from Human Feedback (RLHF) ](https://huggingface.co/blog/rlhf)
+
 ### Relevant repositories and articles
 
 * [:octocat: Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts#prompts); Interesting book to get started and find more thorough references. They go through the different types of prompting techniques, and how to combine them.
