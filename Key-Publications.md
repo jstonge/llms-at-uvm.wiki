@@ -20,6 +20,8 @@
 ### List of lists and lit review
 
 * [All the transformers](https://github.com/huggingface/transformers#model--architectures)
+* [2023-02-12 - Transformer models: an introduction and catalog](https://arxiv.org/abs/2302.07730)
+  * [:globe_with_meridians: Transformer models: an introduction and catalog — 2023 Edition](https://amatriain.net/blog/transformer-models-an-introduction-and-catalog-2d1e9039f376/)
 
 ### Relevant threads and articles
 * [:newspaper: 2023-04-19 - Auto-GPT, BabyAGI, and AgentGPT: How to use AI agents](https://mashable.com/article/autogpt-ai-agents-how-to-get-access)
@@ -30,7 +32,6 @@
 * [2023-04-07 - Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)
 * [2022-03-22 - Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
   * [:movie_camera: OpenAI InstructGPT: Training language models to follow instructions with human feedback ](https://www.youtube.com/watch?v=EWM9wT3z2kY)
-* [2023-02-12 - Transformer models: an introduction and catalog](https://arxiv.org/abs/2302.07730)
 * [2022-03-15 - The Ghost in the Machine has an American accent: value conflict in GPT-3](https://arxiv.org/abs/2203.07785)
 * [2017-07-12 - Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741)
   * [:globe_with_meridians: Learning from human preferences](https://openai.com/research/learning-from-human-preferences)
