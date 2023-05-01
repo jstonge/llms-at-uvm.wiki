@@ -12,6 +12,7 @@
 #### Fine-tuning
 
 * [:mortar_board: :hugs: Fine-tuning a masked language model](https://huggingface.co/learn/nlp-course/chapter7/3?fw=pt)
+* [Continue fine-tuning from a fine-tuned model](https://platform.openai.com/docs/guides/fine-tuning/continue-fine-tuning-from-a-fine-tuned-model)
 
 #### RLHF
 * [:hugs: :globe_with_meridians:  Illustrating Reinforcement Learning from Human Feedback (RLHF) ](https://huggingface.co/blog/rlhf)
