@@ -11,6 +11,7 @@
 * [All the transformers](https://github.com/huggingface/transformers#model--architectures)
 * [2023-02-12 - Transformer models: an introduction and catalog](https://arxiv.org/abs/2302.07730)
   * [:globe_with_meridians: Transformer models: an introduction and catalog — 2023 Edition](https://amatriain.net/blog/transformer-models-an-introduction-and-catalog-2d1e9039f376/)
+* [promptingguide.ai models' collection](https://www.promptingguide.ai/models/collection)
 
 ### Relevant threads and articles
 * [:newspaper: 2023-04-19 - Auto-GPT, BabyAGI, and AgentGPT: How to use AI agents](https://mashable.com/article/autogpt-ai-agents-how-to-get-access)
