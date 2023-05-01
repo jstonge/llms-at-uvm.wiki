@@ -13,8 +13,11 @@
 
 * [:mortar_board: :hugs: Fine-tuning a masked language model](https://huggingface.co/learn/nlp-course/chapter7/3?fw=pt)
 
-### RLHF
+#### RLHF
 * [:hugs: :globe_with_meridians:  Illustrating Reinforcement Learning from Human Feedback (RLHF) ](https://huggingface.co/blog/rlhf)
+
+#### Self-supervised learning
+* [:globe_with_meridians: 2023-04-25 - The self-supervised learning cookbook](https://ai.facebook.com/blog/self-supervised-learning-practical-guide/?utm_source=twitter&utm_medium=organic_social&utm_campaign=blog&utm_content=card)
 
 ### Relevant repositories and articles
 
