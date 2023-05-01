@@ -11,4 +11,5 @@
 ## Timelines
 
 * from [https://ai.v-gar.de/ml/transformer/timeline/](https://ai.v-gar.de/ml/transformer/timeline/) see [pdf](https://github.com/jstonge/llms-at-uvm/blob/main/timeline(1).pdf)
-
+* from [Mooler0410/LLMsPracticalGuide/](https://github.com/Mooler0410/LLMsPracticalGuide)
+<img src="https://github.com/Mooler0410/LLMsPracticalGuide/blob/main/imgs/models-colorgrey.jpg" width="800" height="700">
