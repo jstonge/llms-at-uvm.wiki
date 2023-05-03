@@ -11,6 +11,7 @@
 
 #### Fine-tuning
 
+* [:globe_with_meridians: Fine-Tuning Tips and Exploration on OpenAI's GPT-3 (Weight and Biases)](https://wandb.ai/borisd13/GPT-3/reports/GPT-3-exploration-fine-tuning-tips--VmlldzoxNDYwODA2?utm_source=fully_connected&utm_medium=blog&utm_campaign=openai+gpt-3)
 * [:mortar_board: :hugs: Fine-tuning a masked language model](https://huggingface.co/learn/nlp-course/chapter7/3?fw=pt)
 * [Continue fine-tuning from a fine-tuned model](https://platform.openai.com/docs/guides/fine-tuning/continue-fine-tuning-from-a-fine-tuned-model)
 
