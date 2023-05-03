@@ -1,6 +1,6 @@
 ### Pedagogical materials
 
-
+* [:globe_with_meridians: 2023-05-03 - The Full Story of Large Language Models and RLHF (assemblyAI)](https://www.assemblyai.com/blog/the-full-story-of-large-language-models-and-rlhf/)
 * [:book: :zero: Pretrain's Pretrain, Prompt, Predict](http://pretrain.nlpedia.ai/)
 * [:book: :zero: DAIR's Prompt Engineering Guide](https://www.promptingguide.ai/)
 * [:book: 2023-06-30 Attention Mechanisms and Transformers](https://www.d2l.ai/chapter_attention-mechanisms-and-transformers/index.html)
