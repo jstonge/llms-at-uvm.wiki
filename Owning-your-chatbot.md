@@ -6,6 +6,7 @@
 
 ### "Open source" LLMs
 
+* [:octocat: 2023-05-03 - openlm-research/open_llama](https://github.com/openlm-research/open_llama)
 * [:globe_with_meridians: 2023-04-28 - Stability AI releases StableVicuna, the AI World’s First Open Source RLHF LLM Chatbot](https://stability.ai/blog/stablevicuna-open-source-rlhf-chatbot)
   * [:hugs: CarperAI/stable-vicuna-13b-delta](https://huggingface.co/CarperAI/stable-vicuna-13b-delta)
   * [:globe_with_meridians: Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality](https://vicuna.lmsys.org/)
