@@ -6,6 +6,9 @@
 
 ### "Open source" LLMs
 
+* [:globe_with_meridians: 2023-05-03 - Training a SOTA Code LLM in 1 week and Quantifying the Vibes (Replit)](https://www.latent.space/p/reza-shabani#details)
+  * [:hugs: replit/replit-code-v1-3b](https://huggingface.co/replit/replit-code-v1-3b)
+  * [:bird:](https://twitter.com/pirroh/status/1653586734641471490)
 * [:octocat: 2023-05-03 - openlm-research/open_llama](https://github.com/openlm-research/open_llama)
 * [:globe_with_meridians: 2023-04-28 - Stability AI releases StableVicuna, the AI World’s First Open Source RLHF LLM Chatbot](https://stability.ai/blog/stablevicuna-open-source-rlhf-chatbot)
   * [:hugs: CarperAI/stable-vicuna-13b-delta](https://huggingface.co/CarperAI/stable-vicuna-13b-delta)
@@ -15,7 +18,7 @@
   * [:octocat: stability-AI/stableLM/](https://github.com/stability-AI/stableLM/)
   * [:hugs: stabilityai/stablelm-tuned-alpha-7b](https://huggingface.co/spaces/stabilityai/stablelm-tuned-alpha-chat) 
 * [:hugs: 2023-04-15 - OpenAssistant/oasst-sft-1-pythia-12b](https://huggingface.co/OpenAssistant/oasst-sft-1-pythia-12b)
-  * [:bird: Thread](https://twitter.com/omarsar0/status/1647339407173664772)
+  * [:bird:](https://twitter.com/omarsar0/status/1647339407173664772)
   * [:skull_and_crossbones: paper](https://t.co/t3y2Y2Z5hw)
 * [:octocat: 2023-04-12 - nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)
   * [:hugs: nomic-ai/gpt4all-j-prompt-generations](https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations)
@@ -29,7 +32,7 @@
   * [:skull_and_crossbones: paper](https://arxiv.org/pdf/2304.01373.pdf)
 * [:globe_with_meridians: 2023-03-24 - Dolly](https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html)
 * [:octocat: 2023-03-14 THUDM/ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B/blob/main/README_en.md)
-  * [:bird: Thread](https://twitter.com/thukeg/status/1635669602020601859) 
+  * [:bird:](https://twitter.com/thukeg/status/1635669602020601859) 
 * [:globe_with_meridians: 2023-03-13 - Alpaca 7B](https://crfm.stanford.edu/2023/03/13/alpaca.html)
   * [:octocat: tatsu-lab/stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
 * [:globe_with_meridians: 2023-02-24 - LLaMA](https://ai.facebook.com/blog/large-language-model-llama-meta-ai/)
