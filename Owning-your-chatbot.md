@@ -1,4 +1,5 @@
 ### Relevant resources to deploy our own large lingual models at UVM:
+* [:octocat: 2023-05-14 - How to run Llama 13B with a 6GB graphics card](https://gist.github.com/rain-1/8cc12b4b334052a21af8029aa9c4fafc)
 * [:globe_with_meridians: 2023-04-12 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
   * [:hugs: togethercomputer/RedPajama-Data-1T](https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T)
   * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
@@ -6,6 +7,10 @@
 
 ### "Open source" LLMs
 
+see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) for an updated list.
+
+* [:octocat: s-JoL/Open-Llama](https://github.com/s-JoL/Open-Llama)
+  * [:hugs: s-JoL/Open-Llama-V2](https://huggingface.co/s-JoL/Open-Llama-V2)
 * [:globe_with_meridians: 2023-05-03 - Training a SOTA Code LLM in 1 week and Quantifying the Vibes (Replit)](https://www.latent.space/p/reza-shabani#details)
   * [:hugs: replit/replit-code-v1-3b](https://huggingface.co/replit/replit-code-v1-3b)
   * [:bird:](https://twitter.com/pirroh/status/1653586734641471490)
