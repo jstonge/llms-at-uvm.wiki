@@ -12,6 +12,7 @@
 
 * [Stanford's Center for Research on Foundation Models](https://crfm.stanford.edu/)
 * [Chris Ré's lab (Stanford)](https://hazyresearch.stanford.edu/)
+* [Large Model Systems Organization](https://lmsys.org/); Large Model Systems Organization (LMSYS Org) is an open research organization founded by students and faculty from UC Berkeley in collaboration with UCSD and CMU.
 
 ### GAFA
 
