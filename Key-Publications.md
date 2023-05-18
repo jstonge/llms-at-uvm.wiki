@@ -19,6 +19,13 @@
 
 ### Papers
 
+#### Models
+
+* [Submitted on 27 Feb 2023 - LLaMA: Open and Efficient Foundation Language Models](https://arxiv.org/abs/2302.13971)
+
+#### To classify
+
+* [Submitted on 4 Apr 2023 - LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models](https://arxiv.org/abs/2304.01933)
 * [2023-04-07 - Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)
 * [2022-03-22 - Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
   * [:movie_camera: OpenAI InstructGPT: Training language models to follow instructions with human feedback ](https://www.youtube.com/watch?v=EWM9wT3z2kY)
@@ -26,6 +33,7 @@
 * [2020-05-28 - Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165); Original paper from OpenAI that introduced gpt3 without releasing it because it was too powerful.
 * [2017-07-12 - Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741)
   * [:globe_with_meridians: Learning from human preferences](https://openai.com/research/learning-from-human-preferences)
+* [Submitted on 17 Jun 2021 - LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
 * [2021-02-19 - Calibrate Before Use: Improving Few-Shot Performance of Language Models(Zhao et. al)](https://arxiv.org/abs/2102.09690)
 * [2020-09-02 - Learning to summarize from human feedback](https://arxiv.org/abs/2009.01325)
 
