@@ -14,6 +14,7 @@
 * from [Mooler0410/LLMsPracticalGuide/](https://github.com/Mooler0410/LLMsPracticalGuide)
 <img src="https://github.com/Mooler0410/LLMsPracticalGuide/blob/main/imgs/models-colorgrey.jpg" width="800" height="700">
 
-## leaderboard table
+## Leaderboard tables
 
 * from [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
+* from [lmsys](https://lmsys.org/blog/2023-05-10-leaderboard/)
