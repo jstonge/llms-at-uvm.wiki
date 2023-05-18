@@ -1,3 +1,15 @@
+### Model status
+
+| Component | Description |
+| --- | --- |
+| architecture | LLaMa |
+| size | 7B |
+| memory required | 24GB GPU |
+| datasets involved | [RedPajama](https://www.together.xyz/blog/redpajama) |
+| adapter | [LoRA](https://arxiv.org/abs/2106.09685) (experimental) |
+| adapter | [LLM-Adapters](https://arxiv.org/abs/2304.01933) (experimental) |
+
+
 ### Relevant resources to deploy our own large lingual models at UVM:
 * [:octocat: 2023-05-14 - How to run Llama 13B with a 6GB graphics card](https://gist.github.com/rain-1/8cc12b4b334052a21af8029aa9c4fafc)
 * [:globe_with_meridians: 2023-04-12 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
