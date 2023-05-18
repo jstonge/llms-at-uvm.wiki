@@ -50,6 +50,10 @@ see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/Hugg
 * [:octocat: minGPT](https://github.com/karpathy/minGPT)
 * [:octocat: nanoGPT](https://github.com/karpathy/nanoGPT): rewrite of `minGPT` that prioritizes teeth over education.
 
+### Datasets
+
+* [:globe_with_meridians: 2023-04-17 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
+
 ### Subreddits
 
 * [r/LocalLLaMA/](https://www.reddit.com/r/LocalLLaMA/)
