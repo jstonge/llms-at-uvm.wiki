@@ -9,8 +9,9 @@
 
 see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) for an updated list.
 
-* [:octocat: s-JoL/Open-Llama](https://github.com/s-JoL/Open-Llama)
-  * [:hugs: s-JoL/Open-Llama-V2](https://huggingface.co/s-JoL/Open-Llama-V2)
+* [:octocat: OpenLLaMA: An Open Reproduction of LLaMA](https://github.com/openlm-research/open_llama)
+  * [:octocat: s-JoL/Open-Llama](https://github.com/s-JoL/Open-Llama)
+    * [:hugs: s-JoL/Open-Llama-V2](https://huggingface.co/s-JoL/Open-Llama-V2)
 * [:octocat: 2023-05-03 - imartinez/privateGPT](https://github.com/imartinez/privateGPT); A combination of [LangChain](https://github.com/hwchase17/langchain) and [GPT4All](https://github.com/nomic-ai/gpt4all) and [LlamaCpp](https://github.com/ggerganov/llama.cpp) to run GPT in private.
 * [:globe_with_meridians: 2023-05-03 - Training a SOTA Code LLM in 1 week and Quantifying the Vibes (Replit)](https://www.latent.space/p/reza-shabani#details)
   * [:hugs: replit/replit-code-v1-3b](https://huggingface.co/replit/replit-code-v1-3b)
