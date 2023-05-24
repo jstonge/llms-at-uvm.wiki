@@ -17,6 +17,11 @@
 * [:newspaper: 2023-04-19 - Auto-GPT, BabyAGI, and AgentGPT: How to use AI agents](https://mashable.com/article/autogpt-ai-agents-how-to-get-access)
 * [:bird: 2023-04-17 - Three most notable model releases during following the release of LLaMA,](https://twitter.com/cwolferesearch/status/1647990311547797504)
 
+### Books:
+
+* [Howard et al. (2020-08-25) Deep Learning for Coders with Fastai and PyTorch: AI Applications Without a PhD](https://course.fast.ai/Resources/book.html)
+* [:octocat: Lewis et al. (2022-07-05) Natural Language Processing with Transformers, Revised Edition](https://github.com/nlp-with-transformers)
+
 ### Papers
 
 #### Models
