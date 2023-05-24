@@ -1,3 +1,6 @@
+### One-liner models
+ * [:hugs: transformers](https://github.com/huggingface/transformers)
+
 ### Hyper-parameter tuning:
  * [:hugs: State-of-the-art Parameter-Efficient Fine-Tuning (PEFT) methods](https://pypi.org/project/peft/)
 
