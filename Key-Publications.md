@@ -12,10 +12,15 @@
 * [2023-02-12 - Transformer models: an introduction and catalog](https://arxiv.org/abs/2302.07730)
   * [:globe_with_meridians: Transformer models: an introduction and catalog — 2023 Edition](https://amatriain.net/blog/transformer-models-an-introduction-and-catalog-2d1e9039f376/)
 * [promptingguide.ai models' collection](https://www.promptingguide.ai/models/collection)
+* [:octocat: Mooler0410/LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide)
 
 ### Relevant threads and articles
 * [:newspaper: 2023-04-19 - Auto-GPT, BabyAGI, and AgentGPT: How to use AI agents](https://mashable.com/article/autogpt-ai-agents-how-to-get-access)
 * [:bird: 2023-04-17 - Three most notable model releases during following the release of LLaMA,](https://twitter.com/cwolferesearch/status/1647990311547797504)
+* [:globe_with_meridians: 2023-03-15 - First-Mile vs. Last-Mile AI Systems in the Era of Foundation Models (Hazyresearch)](https://hazyresearch.stanford.edu/blog/2023-03-15-firstmile-lastmile-fm)
+* [:globe_with_meridians: 2023-03-14 - openAI's GPT-4 announcement](https://openai.com/research/gpt-4)
+* [:globe_with_meridians: :mortar_board: 2022-11-17 - Language Models are Changing AI: The Need for Holistic Evaluation (Stanford)](https://crfm.stanford.edu/2022/11/17/helm.html)
+
 
 ### Books:
 
