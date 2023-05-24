@@ -25,6 +25,7 @@
 
 #### To classify
 
+* [Submitted on 23 May 2023 - QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314)
 * [Submitted on 4 Apr 2023 - LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models](https://arxiv.org/abs/2304.01933)
 * [2023-04-07 - Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)
 * [2022-03-22 - Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
