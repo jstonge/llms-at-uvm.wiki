@@ -26,6 +26,7 @@
 
 * [Howard et al. (2020-08-25) Deep Learning for Coders with Fastai and PyTorch: AI Applications Without a PhD](https://course.fast.ai/Resources/book.html)
 * [:octocat: Lewis et al. (2022-07-05) Natural Language Processing with Transformers, Revised Edition](https://github.com/nlp-with-transformers)
+* [Jurafsky & Martin (2023-01-07) Speech and Language Processing (3rd ed. draft)](https://web.stanford.edu/~jurafsky/slp3/)
 
 ### Papers
 
