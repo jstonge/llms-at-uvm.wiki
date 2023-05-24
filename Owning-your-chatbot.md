@@ -11,11 +11,8 @@
 
 
 ### Relevant resources to deploy our own large lingual models at UVM:
+* [:globe_with_meridians: 2023/05/22 - AlpacaFarm: A Simulation Framework for Methods that Learn from Human Feedback(crfm)](https://crfm.stanford.edu/2023/05/22/alpaca-farm.html)
 * [:octocat: 2023-05-14 - How to run Llama 13B with a 6GB graphics card](https://gist.github.com/rain-1/8cc12b4b334052a21af8029aa9c4fafc)
-* [:globe_with_meridians: 2023-04-12 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
-  * [:hugs: togethercomputer/RedPajama-Data-1T](https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T)
-  * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
-  * [Hacker news](https://news.ycombinator.com/item?id=35600860)
 
 ### "Open source" LLMs
 
@@ -66,6 +63,9 @@ see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/Hugg
 ### Datasets
 
 * [:globe_with_meridians: 2023-04-17 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
+  * [:hugs: togethercomputer/RedPajama-Data-1T](https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T)
+  * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
+  * [Hacker news](https://news.ycombinator.com/item?id=35600860)
 
 ### Subreddits
 
