@@ -16,7 +16,7 @@
 
 ### "Open source" LLMs
 
-see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) for an updated list.
+see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) and [sota/sentence-completion-on-hellaswag](https://paperswithcode.com/sota/sentence-completion-on-hellaswag) for updated lists.
 
 * [:globe_with_meridians: May 19, 2023  - How To Finetune GPT Like Large Language Models on a Custom Dataset (Lightning-AI)](https://lightning.ai/pages/blog/how-to-finetune-gpt-like-large-language-models-on-a-custom-dataset/)
   * [:octocat: - Lightning-AI/Lit-Parrot ](https://github.com/Lightning-AI/Lit-Parrot)
