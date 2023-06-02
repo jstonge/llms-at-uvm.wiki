@@ -50,6 +50,23 @@
 * [2021-02-19 - Calibrate Before Use: Improving Few-Shot Performance of Language Models(Zhao et. al)](https://arxiv.org/abs/2102.09690)
 * [2020-09-02 - Learning to summarize from human feedback](https://arxiv.org/abs/2009.01325)
 
+<details><summary>Denis' pick on tokenization</summary>
+
+There are only a few papers to read to be up to speed on how subword tokenization works if you want a solid grasp of what's happening under the hood.
+
+* [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/pdf/1508.07909v5.pdf) introduced the concept of Byte-Pair Encoding (BPE) to language encoding in 2016.
+* The name is a little misleading, as text tokenization can be done at the character or byte level, and this technique can be applied at either level. The reason for the name is that it based on a data compression algorithm of the same name from 1994, proposed in the paper [A New Algorithm for Data Compression](https://www.derczynski.com/papers/archive/BPE_Gage.pdf)
+* Almost immediately after the introduction of BPE, WordPiece was brought to people's attention in Google’s [Neural Machine Translation System: Bridging the Gap between Human and Machine Translation](https://arxiv.org/pdf/1609.08144.pdf)
+* This algorithm had actually been developed in 2012 in the previously obscure paper [Japanese and Korean Voice Search](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/37842.pdf) as a technique not central to the paper that nobody noticed the incredible value of.
+* Then in 2017, [Attention is All You Need](https://arxiv.org/pdf/1706.03762.pdf) introduced transformers, and used WordPiece as it's tokenization method and all transformers since have used subword encoding. Everybody pays attention to the impact of transformers, but subword encoding algorithms were just as important in the natural language revolution, and it would have been impossible without them. They just weren't noticed in the transformer excitement.
+* The third major development in subword encoding was introduced in [SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing](https://arxiv.org/pdf/1808.06226.pdf). SentencePiece introduced the inclusion of larger-than-word structure into the process of subword creation, while being compatible with both BPE and WordPiece techniques.
+* All of these algorithms are meant to address the "rare word" problem in language encoding, and they do so definitively, rendering a slew of other approaches completely obsolete.
+* BPE is based on the frequency of occurrence of elements in training material, and WordPiece takes an entropy minimization approach. Both have similar results. They can also both work on either the byte or character level. There are advantages and disadvantages to both algorithms, and to character level vs byte level encoding. My impression at present is that neither is a clear winner, and that other factors dominate in model performance.
+* GPT appears to use BPE at the byte level, rather than the character level, whereas elsewhere SentencePiece is the dominant algorithm, using an entropy minimization WordPiece-like approach, usually at the character level and occasionally at the byte level. Byte-level encoding is more dominant in tokenizers meant to span multiple languages, where they have clear advantages.
+
+</details>
+
+
 ### talks and playlist
 
 * [:movie_camera: Stanford CS330: Deep Multi-Task and Meta Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rNjRoawgt72BBNwL2V7doGI)
