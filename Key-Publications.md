@@ -8,6 +8,7 @@
 
 ### List of lists and lit review
 
+* [openai/openai-cookbook#prompting-guides](https://github.com/openai/openai-cookbook#prompting-guides)
 * [:globe_with_meridians: Apr 16, 2023 - Understanding Large Language Models A Cross-Section of the Most Relevant Literature To Get Up to Speed](https://magazine.sebastianraschka.com/p/understanding-large-language-models)
 * [All the transformers](https://github.com/huggingface/transformers#model--architectures)
 * [2023-02-12 - Transformer models: an introduction and catalog](https://arxiv.org/abs/2302.07730)
