@@ -18,6 +18,7 @@
 
 see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) and [sota/sentence-completion-on-hellaswag](https://paperswithcode.com/sota/sentence-completion-on-hellaswag) for updated lists.
 
+* [:hugs: Orca: Progressive Learning from Complex Explanation Traces of GPT-4](https://huggingface.co/papers/2306.02707); They want to show how a 13-billion parameter model can learn to imitate the reasoning process of LFMs (such as GPT4).
 * [:globe_with_meridians: May 19, 2023  - How To Finetune GPT Like Large Language Models on a Custom Dataset (Lightning-AI)](https://lightning.ai/pages/blog/how-to-finetune-gpt-like-large-language-models-on-a-custom-dataset/)
   * [:octocat: - Lightning-AI/Lit-Parrot ](https://github.com/Lightning-AI/Lit-Parrot)
 * [:octocat: OpenLLaMA: An Open Reproduction of LLaMA](https://github.com/openlm-research/open_llama)
