@@ -63,6 +63,12 @@ see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/Hugg
 * [:octocat: minGPT](https://github.com/karpathy/minGPT)
 * [:octocat: nanoGPT](https://github.com/karpathy/nanoGPT): rewrite of `minGPT` that prioritizes teeth over education.
 
+### Finetuning strategies
+
+* [:globe_with_meridians: February 01, 2023 The Flan Collection: Advancing open source methods for instruction tuning (Google)](https://ai.googleblog.com/2023/02/the-flan-collection-advancing-open.html)
+  * [:skull: The Flan Collection: Designing Data and Methods for Effective Instruction Tuning](https://arxiv.org/abs/2301.13688)
+
+
 ### Datasets
 
 * [:globe_with_meridians: 2023-04-17 - RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens](https://www.together.xyz/blog/redpajama)
