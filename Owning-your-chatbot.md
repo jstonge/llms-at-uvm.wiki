@@ -76,6 +76,10 @@ see also [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/Hugg
   * [:octocat: togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data)
   * [Hacker news](https://news.ycombinator.com/item?id=35600860)
 
+### Meta-libraries to facilitate open LLM
+
+* [:octocat: bentoml/OpenLLM](https://github.com/bentoml/OpenLLM)
+
 ### Subreddits
 
 * [r/LocalLLaMA/](https://www.reddit.com/r/LocalLLaMA/)
