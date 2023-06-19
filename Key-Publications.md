@@ -68,6 +68,9 @@ There are only a few papers to read to be up to speed on how subword tokenizatio
 
 </details>
 
+### MOOCS
+
+* [Generative AI learning path](https://www.cloudskillsboost.google/paths/118)
 
 ### talks and playlist
 
