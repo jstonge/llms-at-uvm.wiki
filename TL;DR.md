@@ -16,5 +16,5 @@
 
 ## Leaderboard tables
 
-* from [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
+* from [HuggingFaceH4/open_llm_leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard), but note the following [update](https://huggingface.co/blog/evaluating-mmlu-leaderboard).
 * from [lmsys](https://lmsys.org/blog/2023-05-10-leaderboard/)
