@@ -1,5 +1,6 @@
 ### Pedagogical materials
 
+* [meta's get started with llama2 guide](https://llama.meta.com/get-started/)
 * [openai's gpt-best-practices](https://platform.openai.com/docs/guides/gpt-best-practices)
 * [:globe_with_meridians: 2023-05-03 - The Full Story of Large Language Models and RLHF (assemblyAI)](https://www.assemblyai.com/blog/the-full-story-of-large-language-models-and-rlhf/)
 * [:book: :zero: Pretrain's Pretrain, Prompt, Predict](http://pretrain.nlpedia.ai/)
